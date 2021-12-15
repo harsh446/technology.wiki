@@ -1,0 +1,11 @@
+MIUI 13 leaked movies have found out a brand new small widget addition in addition to a Sidebar function together with endless scrolling. 
+MIUI 13 is predicted to pop out quickly and at the same time as [Xiaomi](https://www.ted.com/profiles/28172736) is but to show whatever formally however leaks have found out some capabilities from the approaching Android replace for Xiaomi telephones. Expected to be unveiled on December 28 along the Xiaomi 12 collection flagships, the MIUI 13 replace will carry visible overhaul and a few new capabilities. Today's leak offers us a sneak peak.
+A file from Xiaomi UI has found out a few advertising movies which have been dug out from numerous Xiaomi apps. The remarks app on MIUI has thrown up the MIUI 13 brand, which appearance massively one-of-a-kind from the MIUI 12 brand and offers us a touch of the general layout language at the new edition of the OS. Does the brand new typography advocate a brand new MIUI font?
+
+MIUI 13 leaked capabilities
+Alongside the MIUI 13 brand, the apps have additionally display a few academic movies revealing some new capabilities. Small Widgets is a brand new addition in MIUI 13; some thing that became formerly seen withinside the MIUI 12.five beta. These widgets are harking back to those from iOS 15 and make for extra custom designed homescreens.
+
+Sidebar is every other function coming to [MIUI 13](https://www.youtube.com/redirect?q=https://dailytimespost.com). This is not a brand new function for an Android telecellsmartphone in view that maximum different smartphones the use of a custom Android pores and skin have their very own variations of a short get admission to bar that holds shortcuts and favored apps. The video suggests the Sidebar making it smooth to open apps in floating home windows mode.
+Lastly, Infinity Scroll brings returned endless scrolling to homescreens of MIUI 13. Again, that is a function that Android telephones have had for a long term however has disappeared withinside the current years.
+
+From the seems of it, it appears that evidently MIUI 13 will in large part stay just like the latter variations of MIUI 12 and we assume to peer minor layout tweaks. The consciousness appears to be on multitasking with those leaked capabilities, altohugh Xiaomi can be hiding some thing large for the December 28 release event.
